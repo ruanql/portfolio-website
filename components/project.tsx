@@ -68,9 +68,10 @@ export default function Project({
         <Image
           src={imageUrl}
           alt={`Screenshot of ${title} project`}
-          quality={95}
+          quality={75}
+          sizes="(max-width: 640px) 0px, 28rem"
           className="absolute hidden sm:block top-8 -right-40 w-[28.25rem] rounded-t-lg shadow-2xl
-        transition 
+        transition
         group-hover:scale-[1.04]
         group-hover:-translate-x-3
         group-hover:translate-y-3
