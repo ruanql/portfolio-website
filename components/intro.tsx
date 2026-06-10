@@ -24,12 +24,13 @@ export default function Intro() {
             }}
           >
             <Image
-              src="https://avatars.githubusercontent.com/u/18177535?v=4"
+              src="/profile.jpg"
               alt="Ruan portrait"
               width="192"
               height="192"
-              quality="95"
+              quality={85}
               priority={true}
+              sizes="96px"
               className="h-24 w-24 rounded-full object-cover border-[0.35rem]
                 border-white shadow-xl"
             />
