@@ -41,47 +41,47 @@ export const experiencesData = [
     description:
       "Focus on system scalability and performance, optimizing code and choosing appropriate tools and architectures to support growing demand. Develop and implement monitoring and diagnostic systems to anticipate and resolve issues, including real-time monitoring, metrics, and logging tools. Lead incident response, identifying root causes and developing solutions to prevent recurrence. Collaborate closely with software development, operations, and security teams to ensure system reliability, security, and scalability.",
     icon: React.createElement(FaReact),
-    date: "mai 2024 - Atual",
+    date: "May 2024 - Present",
   },
   {
     title: "Senior Software Engineer",
     location: "Datum, Porto Alegre, RS",
     description:
-      "Desenvolvimento Full Stack de aplicações web para o cliente Getnet pagonext. Implementação de features avançadas usando Node, Typescript, React, MaterialUI, BFF, TDD, Microservices, Jenkins e Git Flow.",
+      "Full-stack development of web applications for client Getnet pagonext. Implementation of advanced features using Node, TypeScript, React, MaterialUI, BFF, TDD, Microservices, Jenkins and Git Flow.",
     icon: React.createElement(CgWorkAlt),
-    date: "mai 2023 - abr 2024",
+    date: "May 2023 - Apr 2024",
   },
   {
     title: "Software Developer",
     location: "Amdocs, São Carlos, SP",
     description:
-      "Desenvolvimento de produtos digitais e aplicações web de alta qualidade usando React, Redux, Vue.js, SASS, Node.js, Typescript, integração de APIs, automação de testes (Cypress), CI/CD e metodologias ágeis.",
+      "Development of high-quality digital products and web applications using React, Redux, Vue.js, SASS, Node.js, TypeScript, API integration, test automation (Cypress), CI/CD and agile methodologies.",
     icon: React.createElement(FaReact),
-    date: "jun 2021 - mai 2023",
+    date: "Jun 2021 - May 2023",
   },
   {
     title: "Frontend Developer",
     location: "Agência Poussée, São Paulo, SP",
     description:
-      "Desenvolvimento de produtos digitais com HTML, CSS, JavaScript, React, Vue, PHP e Wordpress. Trabalho em equipe com designers e PMs, acessibilidade, SEO, Google Analytics e versionamento com Git.",
+      "Development of digital products with HTML, CSS, JavaScript, React, Vue, PHP and WordPress. Worked closely with designers and PMs, accessibility, SEO, Google Analytics and version control with Git.",
     icon: React.createElement(CgWorkAlt),
-    date: "mai 2019 - mai 2021",
+    date: "May 2019 - May 2021",
   },
   {
     title: "Full Stack Developer (Freelancer)",
     location: "São Paulo, SP",
     description:
-      "Criação de landing pages, páginas web, chatbots, email marketing, manutenção de SEO, desenvolvimento de interfaces e uso de plataformas cloud (AWS, Azure, Google Cloud).",
+      "Creation of landing pages, web pages, chatbots, email marketing, SEO maintenance, interface development, and use of cloud platforms (AWS, Azure, Google Cloud).",
     icon: React.createElement(FaReact),
-    date: "mai 2018 - abr 2019",
+    date: "May 2018 - Apr 2019",
   },
   {
     title: "Intern",
     location: "Agência João de Barro, Brotas, SP",
     description:
-      "Estágio em desenvolvimento frontend, criação de landing pages, formulários, chatbots e email marketing. Aprimoramento de habilidades em programação e novas tecnologias.",
+      "Internship in frontend development, creating landing pages, forms, chatbots and email marketing. Improved programming skills and learned new technologies.",
     icon: React.createElement(LuGraduationCap),
-    date: "ago 2017 - jan 2018",
+    date: "Aug 2017 - Jan 2018",
   },
 ] as const;
 
